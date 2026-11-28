@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="61" fill="#fffaf2"/>
+  <circle cx="64" cy="64" r="57" fill="none" stroke="#b58a48" stroke-width="1.5"/>
+  <circle cx="64" cy="64" r="51" fill="none" stroke="#b58a48" stroke-opacity=".42" stroke-width="1"/>
+  <g fill="#f3d9d3" stroke="#b95f68" stroke-opacity=".58" stroke-width="1.2">
+    <path d="M64 25c9 12 9 22 0 29-9-7-9-17 0-29Z"/>
+    <path d="M103 64c-12 9-22 9-29 0 7-9 17-9 29 0Z"/>
+    <path d="M64 103c-9-12-9-22 0-29 9 7 9 17 0 29Z"/>
+    <path d="M25 64c12-9 22-9 29 0-7 9-17 9-29 0Z"/>
+  </g>
+  <g fill="#d79a36">
+    <circle cx="64" cy="13" r="2"/>
+    <circle cx="115" cy="64" r="2"/>
+    <circle cx="64" cy="115" r="2"/>
+    <circle cx="13" cy="64" r="2"/>
+    <path d="m31 28 2.2 4.8 4.8 2.2-4.8 2.2-2.2 4.8-2.2-4.8-4.8-2.2 4.8-2.2z"/>
+    <path d="m97 28 2.2 4.8 4.8 2.2-4.8 2.2-2.2 4.8-2.2-4.8-4.8-2.2 4.8-2.2z"/>
+    <path d="m31 86 2.2 4.8 4.8 2.2-4.8 2.2-2.2 4.8-2.2-4.8-4.8-2.2 4.8-2.2z"/>
+    <path d="m97 86 2.2 4.8 4.8 2.2-4.8 2.2-2.2 4.8-2.2-4.8-4.8-2.2 4.8-2.2z"/>
+  </g>
+  <text x="64" y="72" fill="#87434d" font-family="Georgia,serif" font-size="29" font-weight="600" text-anchor="middle" letter-spacing="-2">A&amp;M</text>
+  <path d="M53 82h22" stroke="#b58a48" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
