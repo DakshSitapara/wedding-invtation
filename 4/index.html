@@ -1,10 +1,14 @@
-    let language = 'en';
-    try { language = localStorage.getItem('am-language') || 'en'; } catch (e) {}
-    if (!translations[language]) language = 'en';
-    let attendance = 'yes';
-    let toastTimer;
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    // Initialize the wedding date before the first language render invokes updateCountdown().
-    const weddingMoment=new Date('2027-02-14T10:00:00+05:30');
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="0; url=../">
+  <link rel="canonical" href="../">
+  <title>Wedding Invitation</title>
+</head>
+<body>
+  <p>This invitation has moved. <a href="../">Open the wedding invitation</a>.</p>
+  <script>window.location.replace('../');</script>
+</body>
+</html>
